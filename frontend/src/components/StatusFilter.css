@@ -1,0 +1,18 @@
+.status-filter-label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #475569;
+  white-space: nowrap;
+}
+
+.status-filter-select {
+  min-width: 155px;
+  border-radius: 8px;
+  border-color: #cbd5e1;
+  cursor: pointer;
+}
+
+.status-filter-select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 0.2rem rgba(37, 99, 235, 0.15);
+}

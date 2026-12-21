@@ -1,0 +1,59 @@
+.task-table thead th {
+  background-color: #f8fafc;
+  color: #475569;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border-bottom: 2px solid #e2e8f0;
+  white-space: nowrap;
+  padding: 0.85rem 0.9rem;
+}
+
+.task-table tbody td {
+  padding: 0.85rem 0.9rem;
+  border-bottom-color: #f1f5f9;
+}
+
+.task-name-cell {
+  font-weight: 600;
+  color: #0f172a;
+  min-width: 160px;
+}
+
+.task-row-completed .task-name-cell {
+  text-decoration: line-through;
+  color: #64748b;
+}
+
+.task-description-cell {
+  max-width: 280px;
+  color: #475569;
+  font-size: 0.92rem;
+}
+
+.status-badge {
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.4em 0.75em;
+  border-radius: 999px;
+}
+
+.badge-pending {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.badge-in-progress {
+  background-color: #dbeafe;
+  color: #1e40af;
+}
+
+.badge-completed {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.task-table-state {
+  background-color: #ffffff;
+}
